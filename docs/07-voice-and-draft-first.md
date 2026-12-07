@@ -6,7 +6,7 @@ Two rules for anything that leaves your team and lands in front of other people.
 
 Bots left alone write like bots. Same stock phrases, same neat little summary at the end of every paragraph. Readers notice.
 
-Write a short skill or instruction, call it `required-voice`, that every bot loads before writing anything public. Mine says, in short:
+Write a short skill or instruction, call it `required-voice`, that every bot loads before writing anything public. The aim is a specific, slightly imperfect human, at about a 9th-10th grade level, with a Flesch Reading Ease score of 60-70. Mine says, in short:
 
 - Mix short sentences with long ones.
 - Use contractions.

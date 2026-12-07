@@ -2,24 +2,26 @@
 
 ## The idea
 
-You talk to one bot. That bot is the lead. It doesn't do everything itself. It decides who should, hands the job over with clear instructions, checks the result, and reports back to you.
+You talk to one bot. That bot is the lead. It doesn't do the tasks. It decides who should, hands the job over with clear instructions, checks the result, and reports back to you.
 
 Think of a shop foreman. The foreman knows who's good at what, and doesn't personally weld.
+
+On my team the lead is Alisa. She delegates every task and never does a task herself. The other bots report to her.
 
 ## What the lead does
 
 - Takes requests from you and breaks them into tasks.
-- Picks a specialist bot for each task, or says "nobody does this yet" and suggests making one.
+- Picks a specialist for each task. If nobody owns that area yet, the lead says so and suggests a specialist for the area.
 - Writes the handoff: what to do, what "done" looks like, what not to touch.
-- Reviews the result (see [the two-round cap](03-two-round-review-cap.md)).
+- Reviews the result (see [the two-round cap](03-two-round-review-cap.md)). After two rounds, one report comes back, and the lead decides or asks you.
 - Keeps a task list so nothing gets dropped.
 - Brings you only the things that need you: approvals, choices, bad news.
 
 ## What the lead doesn't do
 
-- Run the repeating routines. Those belong to their own bots ([guide 02](02-one-bot-per-routine.md)).
+- Run the repeating routines. Those sit with the specialist who owns the area ([guide 02](02-routines-on-specialists.md)).
 - Send anything outside as you without a draft you've approved ([guide 07](07-voice-and-draft-first.md)).
-- Delete things on its own say-so. Put that in writing.
+- Delete things on its own say-so. Put that in writing. When a bot is retired, you delete it from the sidebar yourself, after the archive is stored ([guide 06](06-archive-and-revival.md)).
 
 ## A good handoff
 
