@@ -8,6 +8,8 @@ A skill or instruction that every bot loads before writing anything public. Edit
 
 Anything meant for publication: web pages, social posts, newsletters, bios, flyers, announcements. It doesn't apply to private chat, data files, or text that must stay word for word, such as legal wording.
 
+The test: it sounds like a specific, slightly imperfect human, around a 9th-10th grade level (Flesch Reading Ease 60-70). Smooth and generic is a miss, even when the grammar is clean.
+
 ## Rules
 
 1. Vary sentence length a lot. Two-word sentences are fine. So are long ones, as long as they stay under about 25 words.
@@ -31,7 +33,7 @@ Target: Flesch Reading Ease 60-70, grade level 9-10. Score body text only, not h
 
 ## Final check
 
-- Read it out loud. Does it sound like a person talking to a neighbor?
+- Read it out loud. Does it sound like one specific person, a little uneven, talking to a neighbor?
 - Scan for banned phrases.
 - Are three sentences in a row the same length? Break one up.
 - Is every fact still the same as the source?

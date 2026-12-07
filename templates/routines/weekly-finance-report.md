@@ -1,7 +1,7 @@
-# Routine: Weekly Finance Report
+# Routine: Finance report update
 
-**Bot name:** Weekly Finance Report
-**Schedule:** <Day and time>
+**Runs on:** the Google specialist (on my team, Sheila), inside the [inbox watcher](inbox-triage.md). Not its own bot.
+**Schedule:** When that watcher runs a finance update
 
 ## Prompt
 
@@ -17,6 +17,8 @@ Write a one-page summary of the past week's money.
 
 - Move money, pay bills or change anything.
 - Include full account or card numbers. Last four digits at most.
+- Name the bank, or copy account names into a page that might be shared.
+- Stand this up as a separate bot. It stays inside the inbox watcher.
 
 ## Report
 

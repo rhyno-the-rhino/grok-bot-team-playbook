@@ -6,12 +6,12 @@ Bots use up a plan's room as they work. A team of them can burn through a month 
 
 ## The pattern
 
-A dedicated usage bot runs two checks:
+The ops specialist runs the checks. On my team that's Nora ([guide 02](02-routines-on-specialists.md)). She does two things:
 
-- **Weekly check.** Summarize usage so far, when it resets, and which bots or routines used the most.
-- **Midweek check.** A shorter look. Is anything running far ahead of normal? Is anything stuck in a loop?
+- **A usage report.** Summarize usage so far, when it resets, and which bots or routines used the most.
+- **A Friday alert.** A shorter look. Is anything running far ahead of normal? Is anything stuck in a loop? If the week looks normal, one line is enough.
 
-Each check ends with a recommendation. Examples: "Move the social bot's schedule from daily to three times a week," or "The finance report is running twice. Fix the duplicate."
+When something's off, the note ends with a recommendation. Examples: "Move that routine from daily to three times a week," or "The finance update is running twice. Fix the duplicate."
 
 Prompt: [usage-watch.md](../templates/routines/usage-watch.md).
 
@@ -20,15 +20,16 @@ Prompt: [usage-watch.md](../templates/routines/usage-watch.md).
 Pick your own lines. Mine are roughly:
 
 - Usage ahead of the calendar. Say 60% used with half the cycle left.
-- One bot using a big share of the total.
+- One bot, or one kind of work, using a big share of the total. Video and reel drafts were about 31% of usage here, which is why those reviews stop at two rounds ([guide 03](03-two-round-review-cap.md)).
 - A routine that ran more times than its schedule says it should.
 
 ## Cheap fixes, in order
 
-1. Fix loops. The [two-round cap](03-two-round-review-cap.md) helps.
-2. Reduce how often a routine runs.
-3. Shorten instructions that bots re-read every time.
-4. Retire bots you don't use ([archive, don't delete](06-archive-and-revival.md)).
+1. Fix loops. The [two-round cap](03-two-round-review-cap.md) helps, including on video and reels.
+2. Put a routine on the specialist who already owns the area, so you aren't keeping a bot that only exists to run a schedule ([guide 02](02-routines-on-specialists.md)).
+3. Reduce how often a routine runs.
+4. Shorten instructions that bots re-read every time.
+5. Retire bots you don't use. [Archive first](06-archive-and-revival.md), then you delete the bot from the sidebar.
 
 ## Honest caveat
 
